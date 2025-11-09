@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Collaborative Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Collaborative Canvas</h1>
+      <div class="controls">
+        <div class="tools">
+          <button id="brushTool" class="tool-btn active" title="Brush"><i class="fas fa-paint-brush"></i></button>
+          <button id="eraserTool" class="tool-btn" title="Eraser"><i class="fas fa-eraser"></i></button>
+        </div>
+        <div class="color-size">
+          <label>Color: <input id="colorInput" type="color" value="#000000"></label>
+          <label>Size: <input id="sizeInput" type="range" min="1" max="40" value="4"></label>
+        </div>
+        <div class="actions">
+          <button id="undoBtn" title="Undo"><i class="fas fa-undo"></i></button>
+          <button id="redoBtn" title="Redo"><i class="fas fa-redo"></i></button>
+          <button id="clearBtn" title="Clear All"><i class="fas fa-trash"></i></button>
+        </div>
+      </div>
+      <!-- Font Awesome for icons -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    </header>
+
+    <main>
+      <div class="canvas-wrap">
+        <div class="canvas-inner">
+          <canvas id="committedCanvas"></canvas>
+          <canvas id="localCanvas"></canvas>
+        </div>
+      </div>
+      <aside>
+        <h3>Users</h3>
+        <ul id="usersList"></ul>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="websocket.js"></script>
+  <script src="canvas.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
