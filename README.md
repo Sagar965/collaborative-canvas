@@ -80,7 +80,7 @@ You can simulate or involve several users in different ways:
 
 ## Project Timeline 
 
-I spent about 13 hours building this! Here's how it went:
+I spent about 10 hours building this! Here's how it went:
 
 - Day 1 (2 hours): Implemented the core drawing functionality
 - Day 2 (3 hours): Built and integrated the real-time multiplayer features
